@@ -1,0 +1,146 @@
+Manual Assignment 2:
+
+1.Explain about the advantages and disadvantages of Waterfall Model
+
+                 Waterfall Model
+
+The Waterfall Model is a linear and sequential Software Development Life Cycle (SDLC) model. In this model, each phase is
+
+completed before moving to the next phase. Once a phase is finished, it is difficult to go back and make changes.
+
+Phases:
+
+Requirement Analysis
+System Design
+Implementation (Coding)
+  Testing
+Deployment
+Maintenance
+
+      Advantages of Waterfall Model
+
+Simple and Easy to Understand:
+
+The Waterfall Model is easy to learn and follow because each phase is completed one after another in a fixed order.
+
+Well-Defined Phases:
+
+Every phase has clear objectives, deliverables, and documentation, making the development process organized.
+
+Easy to Manage:
+
+Since each phase is completed before moving to the next, it is easier to monitor and manage the project.
+
+Good Documentation:
+
+Proper documentation is prepared at every stage, which helps in maintenance and future reference.
+
+Suitable for Small Projects:
+
+It is ideal for projects where the requirements are clearly defined and are not expected to change.
+
+Easy to Track Progress:
+
+The completion of each phase makes it easy to measure the project's progress.
+
+Disadvantages of Waterfall Model
+
+Difficult to Make Changes:
+
+Once a phase is completed, making changes is difficult and expensive.
+
+Testing is Done Late:
+
+Testing starts only after the development phase is completed, so defects are identified late.
+
+High Risk:
+
+If the requirements are incorrect or change later, it may require significant rework.
+
+Limited Customer Involvement:
+
+Customers usually see the final product only after development is completed, so feedback comes late.
+
+Not Suitable for Large or Complex Projects:
+
+It does not work well for projects where requirements change frequently.
+
+Time and Cost May Increase:
+
+Changes made in later stages can increase both the project cost and development time.
+
+2.Explain about Kanban
+
+        Kanban
+
+Kanban is an Agile project management method used to manage and improve workflow. It helps teams visualize work, limit
+
+work in progress (WIP), and deliver tasks continuously.
+
+The word Kanban is a Japanese word meaning "Visual Card" or "Signboard".
+
+           How Kanban Works
+
+Tasks are displayed on a Kanban Board, which is divided into columns such as:
+
+To Do – Tasks that need to be started.
+
+In Progress – Tasks currently being worked on.
+
+Testing – Tasks under testing.
+
+Done – Completed tasks.
+
+As work progresses, task cards move from left to right across the board.
+ 
+       Advantages of Kanban
+
+Visualizes Workflow:
+
+Displays all tasks on a Kanban board, making it easy to track progress.
+
+Improves Productivity:
+
+Helps the team focus on completing current tasks before starting new ones.
+
+Continuous Delivery:
+
+Tasks are completed and delivered continuously without waiting for a sprint.
+
+Flexible:
+
+New tasks and changing priorities can be added at any time.
+
+Reduces Work Overload:
+
+Work In Progress (WIP) limits prevent team members from handling too many tasks at once.
+
+Identifies Bottlenecks:
+
+Makes it easy to identify delays and improve workflow.
+
+Disadvantages of Kanban
+
+No Fixed Timeline:
+
+There are no fixed sprints or deadlines, making delivery dates less predictable.
+
+Requires Team Discipline:
+
+Team members must regularly update the Kanban board.
+
+Less Suitable for Large Projects:
+
+Large and complex projects may require additional planning.
+
+Frequent Priority Changes:
+
+Constant addition of new tasks can disrupt the workflow.
+
+Workflow Dependent:
+
+Poor workflow management can reduce team efficiency.
+
+Limited Long-Term Planning:
+
+Kanban focuses on current tasks rather than long-term project planning.
